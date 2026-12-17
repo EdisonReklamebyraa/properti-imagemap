@@ -645,6 +645,9 @@ export default {
     background-repeat: no-repeat;
     background-size: contain;
 }
+.fgsvg {
+    cursor: crosshair;
+}
 .vertex {
     fill: yellow;
 }
